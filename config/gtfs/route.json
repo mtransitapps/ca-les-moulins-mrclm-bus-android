@@ -11,7 +11,7 @@
   "direction_finder_enabled": true,
   "allow_non_descriptive_head_signs_until": {
     "14": "20260610",
-    "18": "20261222"
+    "18": "20271229"
   },
   "allow_non_descriptive_head_signs_until_18_comment": "Same as official website/app",
   "trip_headsign_remove_via": true,
